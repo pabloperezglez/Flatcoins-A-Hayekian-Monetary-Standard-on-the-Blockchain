@@ -1,0 +1,444 @@
+{
+  "data": {
+    "cpi_last_month": "2026-10",
+    "cpi_months_filled_by_interpolation": [
+      "2025-10"
+    ],
+    "main_base": "2020-01",
+    "long_base": "2015-01"
+  },
+  "assets": {
+    "Flatcoin (2015-01)": {
+      "purchasing_power_preserved_%": 100.0,
+      "annualised_real_return_%": 0.0,
+      "max_real_drawdown_%": -0.0,
+      "real_volatility_%": 0.0
+    },
+    "USD cash (2015-01)": {
+      "purchasing_power_preserved_%": 69.24,
+      "annualised_real_return_%": -3.08,
+      "max_real_drawdown_%": -30.76,
+      "real_volatility_%": 1.16
+    },
+    "Bitcoin (2015-01)": {
+      "purchasing_power_preserved_%": 24540.61,
+      "annualised_real_return_%": 59.73,
+      "max_real_drawdown_%": -75.65,
+      "real_volatility_%": 67.22
+    },
+    "Flatcoin (2020-01)": {
+      "purchasing_power_preserved_%": 100.0,
+      "annualised_real_return_%": 0.0,
+      "max_real_drawdown_%": -0.0,
+      "real_volatility_%": 0.0
+    },
+    "USD cash (2020-01)": {
+      "purchasing_power_preserved_%": 76.43,
+      "annualised_real_return_%": -3.9,
+      "max_real_drawdown_%": -24.04,
+      "real_volatility_%": 1.3
+    },
+    "USDC (2020-01)": {
+      "purchasing_power_preserved_%": 76.39,
+      "annualised_real_return_%": -3.91,
+      "max_real_drawdown_%": -24.18,
+      "real_volatility_%": 1.5
+    },
+    "Bitcoin (2020-01)": {
+      "purchasing_power_preserved_%": 666.02,
+      "annualised_real_return_%": 32.43,
+      "max_real_drawdown_%": -75.65,
+      "real_volatility_%": 62.89
+    },
+    "Frax FPI (2022-04)": {
+      "purchasing_power_preserved_%": 96.09,
+      "annualised_real_return_%": -0.88,
+      "max_real_drawdown_%": -11.29,
+      "real_volatility_%": 7.75
+    }
+  },
+  "fpi_tracking": {
+    "start": "2022-04",
+    "end": "2026-10",
+    "tracking_error_annual_%": 7.59,
+    "mean_gap_%": 0.1,
+    "mean_abs_gap_%": 1.46,
+    "max_abs_gap_%": 6.49,
+    "final_gap_%": -3.91,
+    "token_change_%": 12.18,
+    "cpi_change_%": 16.74
+  },
+  "usdc_svb_min_daily_price": {
+    "price": 0.9603,
+    "date": "2023-03-12"
+  },
+  "flatcoin_price_now": {
+    "since 2015-01": 1.4442,
+    "since 2020-01": 1.3083
+  },
+  "negative_adjustments": {
+    "months": 141,
+    "negative_months": 31,
+    "share_negative_%": 21.99,
+    "largest_cut_%": -0.67,
+    "largest_rise_%": 1.37,
+    "mean_abs_adjustment_%": 0.33
+  },
+  "inflation_model": {
+    "phi": 0.4711,
+    "sigma_monthly_%": 0.2685,
+    "sample": "2000-01 to 2026-10",
+    "mean_annual_inflation_%": 2.6271
+  },
+  "regimes": {
+    "Deflation (-2%)": {
+      "flatcoin_price_end_median_$": 0.9,
+      "flatcoin_price_end_p5_$": 0.85,
+      "flatcoin_price_end_p95_$": 0.96,
+      "stablecoin_real_value_end_median_%": 110.8,
+      "share_months_price_falls_%": 66.63,
+      "breakeven_reserve_yield_%": -2.03,
+      "collateral_ratio_end_median_% (yield 4%)": 134.81,
+      "prob_undercollateralised_at_end_%": 0.0,
+      "prob_CR_below_90%_at_any_time_%": 0.0
+    },
+    "Low (2%)": {
+      "flatcoin_price_end_median_$": 1.1,
+      "flatcoin_price_end_p5_$": 1.03,
+      "flatcoin_price_end_p95_$": 1.17,
+      "stablecoin_real_value_end_median_%": 90.72,
+      "share_months_price_falls_%": 33.27,
+      "breakeven_reserve_yield_%": 1.97,
+      "collateral_ratio_end_median_% (yield 4%)": 110.37,
+      "prob_undercollateralised_at_end_%": 0.65,
+      "prob_CR_below_90%_at_any_time_%": 0.0
+    },
+    "High (8%)": {
+      "flatcoin_price_end_median_$": 1.47,
+      "flatcoin_price_end_p5_$": 1.38,
+      "flatcoin_price_end_p95_$": 1.56,
+      "stablecoin_real_value_end_median_%": 68.17,
+      "share_months_price_falls_%": 4.94,
+      "breakeven_reserve_yield_%": 7.97,
+      "collateral_ratio_end_median_% (yield 4%)": 82.93,
+      "prob_undercollateralised_at_end_%": 100.0,
+      "prob_CR_below_90%_at_any_time_%": 98.37
+    },
+    "Very high (20%)": {
+      "flatcoin_price_end_median_$": 2.48,
+      "flatcoin_price_end_p5_$": 2.33,
+      "flatcoin_price_end_p95_$": 2.65,
+      "stablecoin_real_value_end_median_%": 40.25,
+      "share_months_price_falls_%": 0.0,
+      "breakeven_reserve_yield_%": 19.96,
+      "collateral_ratio_end_median_% (yield 4%)": 48.97,
+      "prob_undercollateralised_at_end_%": 100.0,
+      "prob_CR_below_90%_at_any_time_%": 100.0
+    }
+  },
+  "reserves": [
+    {
+      "start": "2015-01",
+      "end": "2026-10",
+      "flatcoin_CR_end_%": 88.51,
+      "flatcoin_CR_min_%": 83.69,
+      "flatcoin_CR_min_month": "2022-06",
+      "stablecoin_CR_end_%": 127.82,
+      "tbill_cumulative_return_%": 27.82,
+      "cpi_cumulative_change_%": 44.42,
+      "extra_yield_needed_per_year_%": 1.04
+    },
+    {
+      "start": "2020-01",
+      "end": "2026-10",
+      "flatcoin_CR_end_%": 92.66,
+      "flatcoin_CR_min_%": 87.61,
+      "flatcoin_CR_min_month": "2022-06",
+      "stablecoin_CR_end_%": 121.23,
+      "tbill_cumulative_return_%": 21.23,
+      "cpi_cumulative_change_%": 30.83,
+      "extra_yield_needed_per_year_%": 1.14
+    }
+  ],
+  "deflation_2008": {
+    "base": "2008-07",
+    "end": "2009-07",
+    "trough_month": "2008-12",
+    "symmetric_price_at_trough_$": 0.9557,
+    "cpi_fall_to_trough_%": -4.4262,
+    "floor_overpayment_at_trough_%": 4.6312,
+    "ratchet_overpayment_at_end_%": 4.7973,
+    "months_below_par_symmetric": 12
+  },
+  "ratchet_drift": [
+    {
+      "base": "2015-01",
+      "end": "2026-10",
+      "ratchet_over_cpi_%": 4.71
+    },
+    {
+      "base": "2020-01",
+      "end": "2026-10",
+      "ratchet_over_cpi_%": 2.42
+    }
+  ],
+  "oracle_lag": [
+    {
+      "lag_months": 1,
+      "window": "2015-2019 (low inflation)",
+      "rmse_%": 0.3,
+      "worst_error_%": -0.59,
+      "worst_month": "2015-03"
+    },
+    {
+      "lag_months": 1,
+      "window": "2021-2022 (inflation surge)",
+      "rmse_%": 0.69,
+      "worst_error_%": -1.35,
+      "worst_month": "2022-06"
+    },
+    {
+      "lag_months": 1,
+      "window": "2023-2026",
+      "rmse_%": 0.4,
+      "worst_error_%": -1.04,
+      "worst_month": "2026-03"
+    },
+    {
+      "lag_months": 2,
+      "window": "2015-2019 (low inflation)",
+      "rmse_%": 0.53,
+      "worst_error_%": -1.08,
+      "worst_month": "2019-04"
+    },
+    {
+      "lag_months": 2,
+      "window": "2021-2022 (inflation surge)",
+      "rmse_%": 1.3,
+      "worst_error_%": -2.43,
+      "worst_month": "2022-06"
+    },
+    {
+      "lag_months": 2,
+      "window": "2023-2026",
+      "rmse_%": 0.73,
+      "worst_error_%": -1.87,
+      "worst_month": "2026-04"
+    },
+    {
+      "lag_months": 3,
+      "window": "2015-2019 (low inflation)",
+      "rmse_%": 0.73,
+      "worst_error_%": -1.5,
+      "worst_month": "2019-04"
+    },
+    {
+      "lag_months": 3,
+      "window": "2021-2022 (inflation surge)",
+      "rmse_%": 1.87,
+      "worst_error_%": -3.03,
+      "worst_month": "2022-03"
+    },
+    {
+      "lag_months": 3,
+      "window": "2023-2026",
+      "rmse_%": 1.01,
+      "worst_error_%": -2.49,
+      "worst_month": "2026-05"
+    }
+  ],
+  "oracle_outage": [
+    {
+      "outage_start": "2019-04",
+      "months": 3,
+      "worst_error_%": -1.31,
+      "catch_up_step_%": 1.33
+    },
+    {
+      "outage_start": "2022-04",
+      "months": 3,
+      "worst_error_%": -4.25,
+      "catch_up_step_%": 4.44
+    }
+  ],
+  "oracle_real_gap_oct_2025": {
+    "note": "BLS published no October 2025 CPI; an oracle holding the Sep-2025 print until the Nov-2025 release",
+    "stale_price_vs_true_%": 0.21
+  },
+  "predictable_steps": [
+    {
+      "window": "2021-01 to 2022-12",
+      "months": 24,
+      "largest_step_%": 1.37,
+      "mean_positive_step_%": 0.68,
+      "months_step_above_0.3%_fee": 17,
+      "months_step_above_0.6%_fee": 10
+    },
+    {
+      "window": "2015-01 to 2026-10",
+      "months": 142,
+      "largest_step_%": 1.37,
+      "mean_positive_step_%": 0.38,
+      "months_step_above_0.3%_fee": 60,
+      "months_step_above_0.6%_fee": 17
+    }
+  ],
+  "largest_genuine_monthly_cpi_move": {
+    "move_%": -1.92,
+    "month": "2008-11",
+    "guard_%": 2.0
+  },
+  "manipulation": {
+    "0": {
+      "mean_error_%": -0.0,
+      "mean_error_p95_%": 0.01,
+      "median_error_%": -0.0,
+      "median_error_p95_%": 0.02,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 0.0,
+      "mean_passes_guard": true,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 0.0,
+      "median_passes_guard": true
+    },
+    "1": {
+      "mean_error_%": 1.43,
+      "mean_error_p95_%": 1.44,
+      "median_error_%": 0.0,
+      "median_error_p95_%": 0.02,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 142844.2,
+      "mean_passes_guard": true,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 378.01,
+      "median_passes_guard": true
+    },
+    "2": {
+      "mean_error_%": 2.86,
+      "mean_error_p95_%": 2.87,
+      "median_error_%": 0.01,
+      "median_error_p95_%": 0.03,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 285725.23,
+      "mean_passes_guard": false,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 1003.62,
+      "median_passes_guard": true
+    },
+    "3": {
+      "mean_error_%": 4.29,
+      "mean_error_p95_%": 4.3,
+      "median_error_%": 0.02,
+      "median_error_p95_%": 0.04,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 428571.25,
+      "mean_passes_guard": false,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 2043.23,
+      "median_passes_guard": true
+    },
+    "4": {
+      "mean_error_%": 5.71,
+      "mean_error_p95_%": 5.72,
+      "median_error_%": 10.0,
+      "median_error_p95_%": 10.0,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 571432.14,
+      "mean_passes_guard": false,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 1000000.0,
+      "median_passes_guard": false
+    },
+    "5": {
+      "mean_error_%": 7.14,
+      "mean_error_p95_%": 7.15,
+      "median_error_%": 10.0,
+      "median_error_p95_%": 10.0,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 714282.89,
+      "mean_passes_guard": false,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 1000000.0,
+      "median_passes_guard": false
+    },
+    "6": {
+      "mean_error_%": 8.57,
+      "mean_error_p95_%": 8.58,
+      "median_error_%": 10.0,
+      "median_error_p95_%": 10.0,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 857148.24,
+      "mean_passes_guard": false,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 1000000.0,
+      "median_passes_guard": false
+    },
+    "7": {
+      "mean_error_%": 10.0,
+      "mean_error_p95_%": 10.0,
+      "median_error_%": 10.0,
+      "median_error_p95_%": 10.0,
+      "mean_reserve_loss_$ (10% of supply redeems, TVL $100m)": 1000000.0,
+      "mean_passes_guard": false,
+      "median_reserve_loss_$ (10% of supply redeems, TVL $100m)": 1000000.0,
+      "median_passes_guard": false
+    }
+  },
+  "hayek": {
+    "standards": {
+      "CPI flatcoin": {
+        "purchasing_power_preserved_%": 100.0,
+        "annualised_real_return_%": 0.0,
+        "max_real_drawdown_%": 0.0,
+        "real_volatility_%": 0.0,
+        "nominal_vol_%": 1.16
+      },
+      "Hayek basket": {
+        "purchasing_power_preserved_%": 112.03,
+        "annualised_real_return_%": 0.97,
+        "max_real_drawdown_%": -41.8,
+        "real_volatility_%": 13.43,
+        "nominal_vol_%": 13.95
+      },
+      "Gold only": {
+        "purchasing_power_preserved_%": 227.22,
+        "annualised_real_return_%": 7.23,
+        "max_real_drawdown_%": -26.29,
+        "real_volatility_%": 12.18,
+        "nominal_vol_%": 12.17
+      },
+      "Oil only": {
+        "purchasing_power_preserved_%": 149.68,
+        "annualised_real_return_%": 3.49,
+        "max_real_drawdown_%": -77.08,
+        "real_volatility_%": 40.62,
+        "nominal_vol_%": 41.22
+      }
+    },
+    "diversification": {
+      "average_single_commodity_vol_%": 23.7,
+      "basket_vol_%": 13.95,
+      "vol_reduction_%": 41.13,
+      "vol_wheat_%": 23.8,
+      "vol_maize_%": 19.15,
+      "vol_sugar_%": 24.62,
+      "vol_cotton_%": 15.65,
+      "vol_copper_%": 15.89,
+      "vol_rubber_%": 25.56,
+      "vol_oil_%": 41.22
+    },
+    "oil_passthrough": {
+      "sample": "2014-04 to 2026-10",
+      "n": 151,
+      "passthrough_sum": 0.0247,
+      "se": 0.0024,
+      "r2": 0.6567
+    },
+    "oil_doubling": {
+      "oil_shock_%": 100.0,
+      "oil_value_share_in_basket_%": 19.09,
+      "CPI_flatcoin_%": 1.73,
+      "Hayek_basket_coin_%": 19.09,
+      "oil_only_coin_%": 100.0,
+      "gold_coin_%": 0.0
+    },
+    "episode_2021_01_to_2022_06": {
+      "CPI flatcoin": 13.28,
+      "Hayek basket": 45.23,
+      "Gold only": -1.61,
+      "Oil only": 120.85
+    },
+    "basket_real_value_range": {
+      "min": 0.693,
+      "min_month": "2020-04",
+      "max": 1.483,
+      "max_month": "2022-05"
+    }
+  }
+}
